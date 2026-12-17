@@ -1,0 +1,82 @@
+:root {
+  --bg: #0d1726;
+  --surface: #142235;
+  --ink: #eef4fa;
+  --accent: #f4b63f;
+}
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #1f334f 0%, var(--bg) 52%);
+  color: var(--ink);
+}
+
+.brand-mark {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.brand-mark span {
+  color: var(--accent);
+}
+
+.hero {
+  border: 1px solid #304766;
+  border-radius: 1.5rem;
+  background: radial-gradient(circle at 88% 20%, rgba(244, 182, 63, 0.2), transparent 45%),
+              linear-gradient(125deg, #16263c, #0f1b2c);
+}
+
+.card {
+  background: var(--surface);
+  border-color: #2b405c;
+  color: var(--ink);
+  transition: transform 0.16s ease, border-color 0.16s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+
+.card-img-top {
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  background: #0c1624;
+}
+
+.card-title {
+  font-size: 1rem;
+  min-height: 2.5rem;
+}
+
+.favorite-active {
+  background: var(--accent);
+  color: #0d1726;
+  border-color: var(--accent);
+}
+
+.detail-image {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+dialog {
+  width: min(760px, calc(100% - 2rem));
+  max-height: 90vh;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid #395070;
+}
+
+dialog::backdrop {
+  background: rgba(5, 10, 18, 0.75);
+}
+
+[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,8 @@
+{
+  "name": "CineGo — Film ve dizi keşfi",
+  "short_name": "CineGo",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0d1726",
+  "theme_color": "#0d1726"
+}
